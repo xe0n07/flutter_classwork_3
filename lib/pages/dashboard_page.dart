@@ -2,7 +2,6 @@ import 'package:classwork_3/pages/area_of_circle.dart';
 import 'package:classwork_3/pages/arithmetic_page.dart';
 import 'package:classwork_3/pages/simple_interest_page.dart';
 import 'package:classwork_3/pages/student_details_page.dart';
-import 'package:flutter/widgets.dart';
 import 'package:material_ui/material_ui.dart';
 
 class Dashboard2Page extends StatefulWidget {
@@ -44,19 +43,19 @@ class _Dashboard2PageState extends State<Dashboard2Page> {
         items: const [
           BottomNavigationBarItem(
             icon: Icon(Icons.circle),
-            label: 'Circle',
+            label: 'Area',
           ),
           BottomNavigationBarItem(
             icon: Icon(Icons.calculate),
-            label: 'Calculate',
+            label: 'Arithmetic',
           ),
           BottomNavigationBarItem(
             icon: Icon(Icons.percent),
-            label: 'Percent',
+            label: 'Simple Interest',
           ),
           BottomNavigationBarItem(
             icon: Icon(Icons.description),
-            label: 'Desccription',
+            label: 'STD Details',
           ),
         ],
       ),
