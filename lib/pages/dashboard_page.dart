@@ -18,7 +18,7 @@ class _Dashboard2PageState extends State<Dashboard2Page> {
     AreaOfCircle(),
     ArithmeticPage(),
     SimpleInterestPage(),
-    StudentDetailsPage()
+    StudentDetailsView()
   ];
 
   @override
